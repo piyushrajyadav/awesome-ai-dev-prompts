@@ -345,6 +345,7 @@ These prompts work with any AI tool that accepts system prompts or custom instru
 | **[Claude](https://claude.ai)** | AI Chat | System Prompt or Project Instructions |
 | **[Claude Code](https://docs.anthropic.com)** | AI Terminal | System Prompt |
 | **[Cline](https://github.com/cline/cline)** | AI Extension | Custom Instructions |
+| [ReMynd](https://remyndai.com) | Productivity | Local photographic memory for your Mac and your AI agents. |
 
 > **Searched for:** cursor prompts, copilot prompts, AI coding prompts, windsurf rules, AI developer tools? You're in the right place.
 
